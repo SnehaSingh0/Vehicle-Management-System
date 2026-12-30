@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vehicle Management System</title>
+     <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- MAIN HEADER -->
+
+    <header>
+
+        <h1>Vehicle Management System</h1>
+
+        <p>Manage your vehicles easily</p>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+
+        <!-- SECTION 1: ADD VEHICLE -->
+
+        <section>
+
+            <h2>Add New Vehicle</h2>
+
+            <form id="vehicleForm">
+
+                <label for="brand">Vehicle Brand:</label>
+
+                <input
+                    type="text"
+                    id="brand"
+                    placeholder="Enter brand"
+                    required
+                >
+
+                <br><br>
+
+
+                <label for="model">Vehicle Model:</label>
+
+                <input
+                    type="text"
+                    id="model"
+                    placeholder="Enter model"
+                    required
+                >
+
+                <br><br>
+
+
+                <label for="year">Manufacturing Year:</label>
+
+                <input
+                    type="number"
+                    id="year"
+                    placeholder="Enter year"
+                    required
+                >
+
+                <br><br>
+
+
+                <button type="submit">
+                    Add Vehicle
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- SECTION 2: SEARCH VEHICLE -->
+
+        <section>
+
+            <h2>Search Vehicle</h2>
+
+            <input
+                type="number"
+                id="searchId"
+                placeholder="Enter Vehicle ID"
+            >
+
+            <button type="button" id="searchButton">
+                Search
+            </button>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- SECTION 3: VEHICLE LIST -->
+
+        <section>
+
+            <h2>All Vehicles</h2>
+
+            <button type="button" id="loadVehicles">
+                Refresh Vehicle List
+            </button>
+
+            <br><br>
+
+
+            <table border="1">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Select</th>
+
+                        <th>ID</th>
+
+                        <th>Brand</th>
+
+                        <th>Model</th>
+
+                        <th>Year</th>
+
+                        <th>Actions</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="vehicleTableBody">
+
+                    <!-- JavaScript will display vehicles here -->
+
+                </tbody>
+
+            </table>
+
+
+            <br>
+
+
+            <button type="button" id="deleteSelected">
+                Delete Selected Vehicles
+            </button>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- SECTION 4: EDIT VEHICLE -->
+
+        <section>
+
+            <h2>Update Vehicle</h2>
+
+            <form id="updateForm">
+
+                <label for="updateId">Vehicle ID:</label>
+
+                <input
+                    type="number"
+                    id="updateId"
+                    placeholder="Enter vehicle ID"
+                    required
+                >
+
+                <br><br>
+
+
+                <label for="updateBrand">New Brand:</label>
+
+                <input
+                    type="text"
+                    id="updateBrand"
+                    placeholder="Enter new brand"
+                    required
+                >
+
+                <br><br>
+
+
+                <label for="updateModel">New Model:</label>
+
+                <input
+                    type="text"
+                    id="updateModel"
+                    placeholder="Enter new model"
+                    required
+                >
+
+                <br><br>
+
+
+                <label for="updateYear">New Year:</label>
+
+                <input
+                    type="number"
+                    id="updateYear"
+                    placeholder="Enter new year"
+                    required
+                >
+
+                <br><br>
+
+
+                <button type="submit">
+                    Update Vehicle
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- STATUS MESSAGE -->
+
+        <section>
+
+            <p id="message"></p>
+
+        </section>
+
+
+    </main>
+<script src="script.js"></script>
+</body>
+
+</html>
